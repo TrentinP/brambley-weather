@@ -1,0 +1,46 @@
+name: Supplement missing weather records
+
+on:
+  schedule:
+    - cron: "43 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Share the collector's lock so independent commits cannot race each other.
+concurrency:
+  group: brambley-weather-collector
+  cancel-in-progress: false
+
+jobs:
+  supplement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Verify supplement calculations
+        run: python -m unittest discover -s tests -v
+      - name: Fetch sources and build completed-day supplement
+        run: python scripts/supplement_weather.py
+      - name: Commit updated supplement
+        run: |
+          git add data/supplemental/
+          if git diff --cached --quiet; then
+            echo "No changed supplemental records."
+            exit 0
+          fi
+          git config user.name "brambley-weather-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "weather: update source-labeled supplement"
+          git push
