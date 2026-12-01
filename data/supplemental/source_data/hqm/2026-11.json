@@ -1,7 +1,7 @@
 {
   "source": "hqm",
   "from_date": "2026-11-01",
-  "through_exclusive": "2026-11-29",
-  "retrieved_at_utc": "2026-11-29T22:30:07.414157Z",
-  "request_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=HQM&data=tmpf&data=metar&year1=2026&month1=11&day1=1&hour1=6&year2=2026&month2=11&day2=29&hour2=9&tz=UTC&format=onlycomma&latlon=no&elev=no&missing=M&trace=T&direct=no&report_type=1&report_type=3&report_type=4"
+  "through_exclusive": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T09:06:02.615286Z",
+  "request_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=HQM&data=tmpf&data=metar&year1=2026&month1=11&day1=1&hour1=6&year2=2026&month2=12&day2=1&hour2=9&tz=UTC&format=onlycomma&latlon=no&elev=no&missing=M&trace=T&direct=no&report_type=1&report_type=3&report_type=4"
 }

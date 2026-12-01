@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "start_date": "2026-10-01",
-  "as_of_date": "2026-11-28",
-  "generated_at_utc": "2026-11-29T22:30:15.084328Z",
+  "as_of_date": "2026-11-30",
+  "generated_at_utc": "2026-12-01T09:06:05.416062Z",
   "timezone": "America/Los_Angeles",
   "sources": {
     "brambley": {
@@ -22,7 +22,7 @@
       "decoder_reference": "https://www.weather.gov/lot/weather_observations_faq",
       "maximum_interpolated_gap_minutes": 20,
       "minimum_coverage_fraction": 0.95,
-      "retrieved_at_utc": "2026-11-29T22:30:07.414157Z"
+      "retrieved_at_utc": "2026-12-01T09:06:02.615286Z"
     },
     "bkbw1": {
       "id": "BKBW1",
@@ -38,7 +38,7 @@
       "variable_reference": "https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displaySHEF.pl?shef_code=RWIRG",
       "interval_reference": "https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/s3fs-public/publication/pms426-3.pdf",
       "minimum_coverage_fraction": 1.0,
-      "retrieved_at_utc": "2026-11-29T22:30:14.519041Z"
+      "retrieved_at_utc": "2026-12-01T09:06:04.262697Z"
     }
   },
   "daily": [
@@ -2486,6 +2486,91 @@
       },
       "solar_external_rejection_reason": null,
       "solar_external_partial_kwh_m2": null
+    },
+    {
+      "date": "2026-11-29",
+      "avg_c": 8.66,
+      "high_c": 8.72,
+      "low_c": 8.61,
+      "rain_mm": 16.51,
+      "gust_kn": 5.04,
+      "pressure_hpa": 994.2,
+      "humidity_pct": 81.0,
+      "uv_max": null,
+      "solar_avg_w_m2": 18.29,
+      "solar_max_w_m2": 108.0,
+      "solar_energy_kwh_m2": 0.439,
+      "wind_avg_kn": 1.53,
+      "observation_count": 288.0,
+      "temperature_source": "brambley",
+      "temperature_sources": {
+        "avg_c": "brambley",
+        "high_c": "brambley",
+        "low_c": "brambley"
+      },
+      "temperature_coverage": null,
+      "temperature_rejection_reason": null,
+      "solar_source": "bkbw1",
+      "solar_rejection_reason": "missing_onsite_solar",
+      "solar_coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 25
+      },
+      "solar_onsite_coverage": {
+        "covered_hours": 0.0,
+        "expected_hours": 24.0,
+        "fraction": 0.0,
+        "observations": 0
+      },
+      "solar_external_rejection_reason": null,
+      "solar_external_partial_kwh_m2": null
+    },
+    {
+      "date": "2026-11-30",
+      "avg_c": 10.31,
+      "high_c": 13.0,
+      "low_c": 8.9,
+      "rain_mm": 24.38,
+      "gust_kn": 12.86,
+      "pressure_hpa": 982.3,
+      "humidity_pct": null,
+      "uv_max": null,
+      "solar_avg_w_m2": null,
+      "solar_max_w_m2": null,
+      "solar_energy_kwh_m2": null,
+      "wind_avg_kn": 1.95,
+      "observation_count": 171.0,
+      "temperature_source": "hqm",
+      "temperature_sources": {
+        "avg_c": "hqm",
+        "high_c": "hqm",
+        "low_c": "hqm"
+      },
+      "temperature_coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 321
+      },
+      "temperature_rejection_reason": "missing_onsite_temperature",
+      "solar_source": null,
+      "solar_rejection_reason": "missing_onsite_solar",
+      "solar_coverage": {
+        "covered_hours": 23.0,
+        "expected_hours": 24.0,
+        "fraction": 0.958333,
+        "observations": 24
+      },
+      "solar_onsite_coverage": {
+        "covered_hours": 0.0,
+        "expected_hours": 24.0,
+        "fraction": 0.0,
+        "observations": 0
+      },
+      "solar_external_rejection_reason": "incomplete_external_solar_coverage",
+      "solar_external_partial_kwh_m2": 0.239
     }
   ],
   "monthly_temperature": [
@@ -2497,6 +2582,17 @@
       "avg_low_c": 7.4,
       "onsite_days": 15,
       "external_days": 16,
+      "missing_days": 0,
+      "source_name": "Brambley + Hoquiam Bowerman Airport (HQM)"
+    },
+    {
+      "month": "2026-11",
+      "max_c": 18.39,
+      "avg_high_c": 12.23,
+      "min_c": 0.5,
+      "avg_low_c": 7.26,
+      "onsite_days": 28,
+      "external_days": 2,
       "missing_days": 0,
       "source_name": "Brambley + Hoquiam Bowerman Airport (HQM)"
     }
@@ -3326,6 +3422,34 @@
         "observations": 25
       },
       "rejection_reason": null,
+      "onsite_rejection_reason": "missing_onsite_solar"
+    },
+    {
+      "date": "2026-11-29",
+      "kwh_m2": 0.439,
+      "complete": true,
+      "source": "bkbw1",
+      "coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 25
+      },
+      "rejection_reason": null,
+      "onsite_rejection_reason": "missing_onsite_solar"
+    },
+    {
+      "date": "2026-11-30",
+      "kwh_m2": null,
+      "complete": false,
+      "source": null,
+      "coverage": {
+        "covered_hours": 23.0,
+        "expected_hours": 24.0,
+        "fraction": 0.958333,
+        "observations": 24
+      },
+      "rejection_reason": "incomplete_external_solar_coverage",
       "onsite_rejection_reason": "missing_onsite_solar"
     }
   ],
