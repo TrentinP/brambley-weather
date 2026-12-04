@@ -1,4 +1,4 @@
 date_local,temperature_avg_c,temperature_high_c,temperature_low_c,humidity_avg_pct,pressure_avg_hpa,wind_avg_kn,peak_gust_kn,rain_total_mm,solar_peak_w_m2,solar_energy_kwh_m2,observation_count
 2026-12-01,8.39,8.39,8.39,90.5,1004.4,1.96,14.95,3.3,,,288
 2026-12-02,,,,,1005.4,0.11,1.91,6.6,,,264
-2026-12-03,,,,,999.7,0.22,1.91,6.6,,,28
+2026-12-03,,,,,1002.0,0.62,2.95,19.3,,,278
