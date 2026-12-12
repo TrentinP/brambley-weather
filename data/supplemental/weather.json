@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "start_date": "2026-10-01",
-  "as_of_date": "2026-12-10",
-  "generated_at_utc": "2026-12-11T09:53:12.303655Z",
+  "as_of_date": "2026-12-11",
+  "generated_at_utc": "2026-12-12T10:19:29.472785Z",
   "timezone": "America/Los_Angeles",
   "sources": {
     "brambley": {
@@ -22,7 +22,7 @@
       "decoder_reference": "https://www.weather.gov/lot/weather_observations_faq",
       "maximum_interpolated_gap_minutes": 20,
       "minimum_coverage_fraction": 0.95,
-      "retrieved_at_utc": "2026-12-11T09:53:09.844261Z"
+      "retrieved_at_utc": "2026-12-12T10:19:26.178950Z"
     },
     "bkbw1": {
       "id": "BKBW1",
@@ -38,7 +38,7 @@
       "variable_reference": "https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displaySHEF.pl?shef_code=RWIRG",
       "interval_reference": "https://fs-prod-nwcg.s3.us-gov-west-1.amazonaws.com/s3fs-public/publication/pms426-3.pdf",
       "minimum_coverage_fraction": 1.0,
-      "retrieved_at_utc": "2026-12-11T09:53:11.368056Z"
+      "retrieved_at_utc": "2026-12-12T10:19:27.953459Z"
     }
   },
   "daily": [
@@ -2659,7 +2659,7 @@
     },
     {
       "date": "2026-12-03",
-      "avg_c": 7.52,
+      "avg_c": 7.53,
       "high_c": 10.0,
       "low_c": 6.0,
       "rain_mm": 19.3,
@@ -2967,16 +2967,16 @@
       "avg_c": 9.49,
       "high_c": 12.0,
       "low_c": 5.0,
-      "rain_mm": 25.65,
+      "rain_mm": 27.43,
       "gust_kn": 17.9,
-      "pressure_hpa": 1005.2,
+      "pressure_hpa": 1005.5,
       "humidity_pct": null,
       "uv_max": null,
       "solar_avg_w_m2": 23.58,
       "solar_max_w_m2": 154.0,
       "solar_energy_kwh_m2": 0.566,
-      "wind_avg_kn": 4.32,
-      "observation_count": 192.0,
+      "wind_avg_kn": 4.59,
+      "observation_count": 288.0,
       "temperature_source": "hqm",
       "temperature_sources": {
         "avg_c": "hqm",
@@ -2987,7 +2987,52 @@
         "covered_hours": 24.0,
         "expected_hours": 24.0,
         "fraction": 1.0,
-        "observations": 303
+        "observations": 304
+      },
+      "temperature_rejection_reason": "missing_onsite_temperature",
+      "solar_source": "bkbw1",
+      "solar_rejection_reason": "missing_onsite_solar",
+      "solar_coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 25
+      },
+      "solar_onsite_coverage": {
+        "covered_hours": 0.0,
+        "expected_hours": 24.0,
+        "fraction": 0.0,
+        "observations": 0
+      },
+      "solar_external_rejection_reason": null,
+      "solar_external_partial_kwh_m2": null
+    },
+    {
+      "date": "2026-12-11",
+      "avg_c": 5.54,
+      "high_c": 8.0,
+      "low_c": 1.7,
+      "rain_mm": 19.05,
+      "gust_kn": 13.82,
+      "pressure_hpa": 1013.4,
+      "humidity_pct": null,
+      "uv_max": null,
+      "solar_avg_w_m2": 25.29,
+      "solar_max_w_m2": 161.0,
+      "solar_energy_kwh_m2": 0.607,
+      "wind_avg_kn": 0.39,
+      "observation_count": 274.0,
+      "temperature_source": "hqm",
+      "temperature_sources": {
+        "avg_c": "hqm",
+        "high_c": "hqm",
+        "low_c": "hqm"
+      },
+      "temperature_coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 294
       },
       "temperature_rejection_reason": "missing_onsite_temperature",
       "solar_source": "bkbw1",
@@ -4016,6 +4061,20 @@
     {
       "date": "2026-12-10",
       "kwh_m2": 0.566,
+      "complete": true,
+      "source": "bkbw1",
+      "coverage": {
+        "covered_hours": 24.0,
+        "expected_hours": 24.0,
+        "fraction": 1.0,
+        "observations": 25
+      },
+      "rejection_reason": null,
+      "onsite_rejection_reason": "missing_onsite_solar"
+    },
+    {
+      "date": "2026-12-11",
+      "kwh_m2": 0.607,
       "complete": true,
       "source": "bkbw1",
       "coverage": {
