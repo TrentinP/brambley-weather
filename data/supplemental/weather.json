@@ -2,7 +2,7 @@
   "schema_version": 1,
   "start_date": "2026-10-01",
   "as_of_date": "2026-12-15",
-  "generated_at_utc": "2026-12-16T08:59:38.085604Z",
+  "generated_at_utc": "2026-12-17T01:06:31.093967Z",
   "timezone": "America/Los_Angeles",
   "sources": {
     "brambley": {
@@ -3194,14 +3194,14 @@
       "low_c": 3.9,
       "rain_mm": 3.05,
       "gust_kn": 20.77,
-      "pressure_hpa": 1015.9,
+      "pressure_hpa": 1015.8,
       "humidity_pct": null,
       "uv_max": null,
       "solar_avg_w_m2": 39.21,
       "solar_max_w_m2": 304.0,
       "solar_energy_kwh_m2": 0.941,
-      "wind_avg_kn": 2.25,
-      "observation_count": 264.0,
+      "wind_avg_kn": 2.12,
+      "observation_count": 288.0,
       "temperature_source": "hqm",
       "temperature_sources": {
         "avg_c": "hqm",
