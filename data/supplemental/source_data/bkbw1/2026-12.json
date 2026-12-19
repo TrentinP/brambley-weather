@@ -1,7 +1,7 @@
 {
   "source": "bkbw1",
   "from_date": "2026-12-01",
-  "through_exclusive": "2026-12-18",
-  "retrieved_at_utc": "2026-12-18T23:07:14.094875Z",
-  "request_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/hads.py?network=WA_DCP&stations=BKBW1&sts=2026-12-01T07%3A00Z&ets=2026-12-18T09%3A00Z&what=txt&delim=comma"
+  "through_exclusive": "2026-12-19",
+  "retrieved_at_utc": "2026-12-19T22:33:59.523905Z",
+  "request_url": "https://mesonet.agron.iastate.edu/cgi-bin/request/hads.py?network=WA_DCP&stations=BKBW1&sts=2026-12-01T07%3A00Z&ets=2026-12-19T09%3A00Z&what=txt&delim=comma"
 }
